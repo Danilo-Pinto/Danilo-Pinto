@@ -1,16 +1,40 @@
-## Hi there 👋
+# Danilo Pinto
 
-<!--
-**Danilo-Pinto/Danilo-Pinto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Back-end developer. I build APIs and web apps with Node.js, PHP and MySQL.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [url-shortener](https://github.com/Danilo-Pinto/url-shortener)
+URL shortener API in TypeScript and Express, with SQLite storage.
+
+- Admin endpoints protected by API key, per-IP rate limiting, security headers
+- 15 automated tests, Docker, GitHub Actions CI
+
+### [samurai-source](https://github.com/Danilo-Pinto/samurai-source)
+REST API for anime data — episodes, genres, search and video links — built with Node.js, Express and Cheerio.
+
+- Streaming proxy with Range support and automatic retry when the source link expires
+- In-memory cache with anti-stampede protection
+- 61 automated tests, Docker, GitHub Actions CI
+
+### [post-for-you](https://github.com/Danilo-Pinto/post-for-you)
+Instagram-style photo app with a PHP and MySQL back-end: feed, stories, likes, comments and profile grid.
+
+- Password hashing, token-based auth, prepared statements
+- Live demo: [post-for-you.infinityfreeapp.com](https://post-for-you.infinityfreeapp.com)
+- GitHub Actions CI with PHP lint on every push
+
+## Stack
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+
+## Contact
+
+GitHub: [@Danilo-Pinto](https://github.com/Danilo-Pinto) · X: [@dhanilo_dev](https://x.com/Dhanilo_dev)
