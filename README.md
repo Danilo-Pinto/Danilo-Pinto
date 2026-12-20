@@ -28,6 +28,18 @@ Instagram-style photo app with a PHP and MySQL back-end: feed, stories, likes, c
 - 🌐 Live demo: [post-for-you.infinityfreeapp.com](https://post-for-you.infinityfreeapp.com)
 - ✅ GitHub Actions CI with PHP lint on every push
 
+### 📱 [samurai-app](https://github.com/Danilo-Pinto/samurai-app)
+Android app in React Native (Expo) for the samurai-source API: latest episodes, search, genres and video playback with seek.
+
+- ▶️ Video player with fullscreen, picture-in-picture and 720p/360p quality switch
+- 📦 CI builds an installable APK; version tags publish it on GitHub Releases
+
+### 📊 [sheets-ledger](https://github.com/Danilo-Pinto/sheets-ledger)
+Expense-tracker REST API in Node.js and Express using Google Sheets as an improvised backend, with a zero-credential demo mode.
+
+- 🧾 Every expense is a spreadsheet row; full CRUD with filters and totals
+- ✅ 8 automated tests, Docker, GitHub Actions CI
+
 ---
 
 ## 🛠️ Stack
@@ -40,6 +52,7 @@ Instagram-style photo app with a PHP and MySQL back-end: feed, stories, likes, c
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![React Native](https://img.shields.io/badge/React%20Native-61DAFB?logo=react&logoColor=black)
 
 ---
 
