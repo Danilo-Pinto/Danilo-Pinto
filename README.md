@@ -1,30 +1,36 @@
-# Danilo Pinto
+<p align="center">
+  <img src="./assets/banner.svg" alt="Danilo Pinto — back-end developer" width="100%">
+</p>
 
-Back-end developer. I build APIs and web apps with Node.js, PHP and MySQL.
+👋 Hi, I'm Danilo — a **back-end developer**. I build APIs and web apps with Node.js, PHP and MySQL.
 
-## Projects
+---
 
-### [url-shortener](https://github.com/Danilo-Pinto/url-shortener)
+## 🚀 Projects
+
+### 🔗 [url-shortener](https://github.com/Danilo-Pinto/url-shortener)
 URL shortener API in TypeScript and Express, with SQLite storage.
 
-- Admin endpoints protected by API key, per-IP rate limiting, security headers
-- 15 automated tests, Docker, GitHub Actions CI
+- 🔐 Admin endpoints protected by API key, per-IP rate limiting, security headers
+- ✅ 15 automated tests, Docker, GitHub Actions CI
 
-### [samurai-source](https://github.com/Danilo-Pinto/samurai-source)
+### ⚔️ [samurai-source](https://github.com/Danilo-Pinto/samurai-source)
 REST API for anime data — episodes, genres, search and video links — built with Node.js, Express and Cheerio.
 
-- Streaming proxy with Range support and automatic retry when the source link expires
-- In-memory cache with anti-stampede protection
-- 61 automated tests, Docker, GitHub Actions CI
+- 🎬 Streaming proxy with Range support and automatic retry when the source link expires
+- ⚡ In-memory cache with anti-stampede protection
+- ✅ 61 automated tests, Docker, GitHub Actions CI
 
-### [post-for-you](https://github.com/Danilo-Pinto/post-for-you)
+### 📸 [post-for-you](https://github.com/Danilo-Pinto/post-for-you)
 Instagram-style photo app with a PHP and MySQL back-end: feed, stories, likes, comments and profile grid.
 
-- Password hashing, token-based auth, prepared statements
-- Live demo: [post-for-you.infinityfreeapp.com](https://post-for-you.infinityfreeapp.com)
-- GitHub Actions CI with PHP lint on every push
+- 🔑 Password hashing, token-based auth, prepared statements
+- 🌐 Live demo: [post-for-you.infinityfreeapp.com](https://post-for-you.infinityfreeapp.com)
+- ✅ GitHub Actions CI with PHP lint on every push
 
-## Stack
+---
+
+## 🛠️ Stack
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -35,6 +41,8 @@ Instagram-style photo app with a PHP and MySQL back-end: feed, stories, likes, c
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
-## Contact
+---
 
-GitHub: [@Danilo-Pinto](https://github.com/Danilo-Pinto) · X: [@dhanilo_dev](https://x.com/Dhanilo_dev)
+## 📫 Contact
+
+🐙 GitHub: [@Danilo-Pinto](https://github.com/Danilo-Pinto) · 🐦 X: [@dhanilo_dev](https://x.com/Dhanilo_dev)
