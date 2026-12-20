@@ -42,6 +42,12 @@ Expense-tracker REST API in Node.js and Express using Google Sheets as an improv
 
 ---
 
+## 🤝 Open source
+
+- [ChurchCRM](https://github.com/ChurchCRM/CRM/pull/13904) — explained the database initialization step in the setup wizard (merged)
+
+---
+
 ## 🛠️ Stack
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
