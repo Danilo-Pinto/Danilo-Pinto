@@ -40,6 +40,18 @@ Expense-tracker REST API in Node.js and Express using Google Sheets as an improv
 - 🧾 Every expense is a spreadsheet row; full CRUD with filters and totals
 - ✅ 8 automated tests, Docker, GitHub Actions CI
 
+### 🦆 [speedy-duck-3d](https://github.com/Danilo-Pinto/speedy-duck-3d)
+3D duck game built for the web.
+
+- 🌐 Play it live: [danilo-pinto.github.io/speedy-duck-3d](https://danilo-pinto.github.io/speedy-duck-3d/)
+- 🎮 Also ported to PlayStation 2 as [speedy-duck-ps2](https://github.com/Danilo-Pinto/speedy-duck-ps2)
+
+### 🎮 [speedy-duck-ps2](https://github.com/Danilo-Pinto/speedy-duck-ps2)
+PlayStation 2 homebrew version of Speedy Duck 3D, with a START GAME / HOW TO PLAY menu.
+
+- 💿 Release v1.0.0 ships a ready-to-run ISO (no BIOS included)
+- ✅ 13 automated tests, GitHub Actions CI
+
 ---
 
 ## 🤝 Open source
