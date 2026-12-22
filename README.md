@@ -12,7 +12,7 @@
 URL shortener API in TypeScript and Express, with SQLite storage.
 
 - 🔐 Admin endpoints protected by API key, per-IP rate limiting, security headers
-- ✅ 15 automated tests, Docker, GitHub Actions CI
+- ✅ 16 automated tests, Docker, GitHub Actions CI
 
 ### ⚔️ [samurai-source](https://github.com/Danilo-Pinto/samurai-source)
 REST API for anime data — episodes, genres, search and video links — built with Node.js, Express and Cheerio.
